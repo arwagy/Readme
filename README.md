@@ -31,5 +31,4 @@ I'm interested in building practical solutions using data science and artificial
 ### Contact
 - **Email:** arwa.sala225@gmail.com
 - **LinkedIn:** [Arwa Salah El-Din](https://www.linkedin.com/in/arwa-salah-80a22b227/)
-- **HackerRank:** [arwa_sala225](https://www.hackerrank.com/profile/arwa_sala225)
 - **Codeforces:** [arwa..22](https://codeforces.com/profile/arwa..22)
