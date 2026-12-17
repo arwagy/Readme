@@ -9,7 +9,6 @@ I'm a Computer Science student passionate about **Artificial Intelligence, Data 
 - 🧠 Experienced in problem-solving and software development.
 - 🎓 Completed an LLM Internship at Tips Hindawi.
 - 🚀 Always exploring new technologies and building practical projects.
-- 📂 [**Explore My Projects Portfolio**](https://www.canva.com/design/DAGZGWV9X9c/evIb3Waz_aEnmUwM8Bjwlw/edit?ui=eyJEIjp7IlAiOnsiQiI6ZmFsc2V9fX0)
 - 📫 **Email:** [arwa.sala225@gmail.com](mailto\:arwa.sala225@gmail.com)
 
 ---
